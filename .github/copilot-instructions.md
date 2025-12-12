@@ -1,5 +1,7 @@
 # GitHub Copilot Chat Extension - Copilot Instructions
 
+チャットへの回答は日本語で行ってください。コードの中のコメントやプロンプトは英語で記述してください。
+
 ## Project Overview
 
 This is the **GitHub Copilot Chat** extension for Visual Studio Code - a VS Code extension that provides conversational AI assistance, a coding agent with many tools, inline editing capabilities, and advanced AI-powered features for VS Code.
